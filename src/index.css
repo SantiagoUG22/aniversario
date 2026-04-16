@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0B0B0E;
+  --color-surface: #15151A;
+  --color-primary: #eab308;
+  --color-text: #EDEDED;
+  --color-muted: #8F8F98;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  body {
+    @apply bg-background text-text antialiased;
+  }
+  ::selection {
+    @apply bg-primary/30;
+  }
+}
+
+@utility glass {
+  @apply bg-surface/40 backdrop-blur-md border border-white/5;
+}
