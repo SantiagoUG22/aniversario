@@ -47,6 +47,7 @@ export default function PhotoGallery() {
             <img
               src={photo.src}
               alt={photo.alt}
+              loading="lazy"
               className="w-full h-auto block transition-transform duration-700 group-hover:scale-110"
             />
             <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-20">

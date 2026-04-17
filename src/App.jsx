@@ -1,8 +1,9 @@
-import { useState } from 'react';
+import { useState, lazy, Suspense } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import AuthScreen from './components/AuthScreen';
-import MainScreen from './components/MainScreen';
 import SpaceBackground from './components/SpaceBackground';
+
+const MainScreen = lazy(() => import('./components/MainScreen'));
 
 function App() {
 
@@ -22,10 +23,12 @@ function App() {
             onAuthenticate={() => setIsAuthenticated(true)}
           />
         ) : (
-          <MainScreen
-            key="main"
-            startDate={START_DATE}
-          />
+          <Suspense fallback={<div className="min-h-screen flex items-center justify-center text-primary">Cargando nuestro universo...</div>}>
+            <MainScreen
+              key="main"
+              startDate={START_DATE}
+            />
+          </Suspense>
         )}
       </AnimatePresence>
     </div>
