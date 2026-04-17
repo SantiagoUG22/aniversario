@@ -29,11 +29,11 @@ export default function AuthScreen({ onAuthenticate, targetPassword }) {
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
             transition={{ type: "spring", stiffness: 200, delay: 0.2 }}
-            className="w-16 h-16 bg-surface/80 rounded-full flex items-center justify-center mx-auto mb-4 border border-white/5"
+            className="w-16 h-16 bg-white/5 rounded-full flex items-center justify-center mx-auto mb-4 border border-white/10"
           >
             <Lock className="text-primary w-6 h-6" />
           </motion.div>
-          <h1 className="text-2xl font-semibold mb-2">Acceso Restringido</h1>
+          <h1 className="text-2xl font-semibold mb-2 bg-clip-text text-transparent bg-gradient-to-b from-white to-white/70">Acceso Restringido</h1>
           <p className="text-muted text-sm">
             Ingresa la fecha de nuestro aniversario para continuar.
           </p>
@@ -49,8 +49,8 @@ export default function AuthScreen({ onAuthenticate, targetPassword }) {
                   setPassword(e.target.value);
                   setError(false);
                 }}
-                placeholder="Ejemplo: 14022023"
-                className={`w-full bg-surface/50 border ${error ? 'border-red-500/50' : 'border-white/10'} rounded-xl px-4 py-3 placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-transparent transition-all`}
+                placeholder="DDMMAAAA"
+                className={`w-full bg-white/[0.03] border ${error ? 'border-red-500/50' : 'border-white/10'} rounded-xl px-4 py-3 placeholder:text-muted/30 focus:outline-none focus:ring-1 focus:ring-primary/30 focus:border-transparent transition-all text-center tracking-widest`}
               />
               <button
                 type="submit"

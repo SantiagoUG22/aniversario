@@ -59,7 +59,7 @@ export default function CountdownTimer({ startDate }) {
               >
                 {String(item.value).padStart(2, '0')}
               </motion.div>
-              <span className="text-xs md:text-sm font-medium tracking-widest text-primary/80">
+              <span className="text-xs md:text-sm font-medium tracking-widest text-primary/60">
                 {item.label}
               </span>
             </div>

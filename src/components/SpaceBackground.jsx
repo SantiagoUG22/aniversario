@@ -41,12 +41,12 @@ export default function SpaceBackground() {
       ))}
 
       {/* Celestial glow (Moon/Sun) */}
-      <div className="absolute top-[10%] right-[10%] w-64 h-64 bg-white/5 rounded-full blur-[80px]" />
+      <div className="absolute top-[10%] right-[10%] w-64 h-64 bg-primary/5 rounded-full blur-[80px]" />
       
       {/* Distant Nebulas */}
       <div className="absolute -top-[20%] -left-[10%] w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px]" />
-      <div className="absolute top-[40%] -right-[10%] w-[400px] h-[400px] bg-blue-500/10 rounded-full blur-[150px]" />
-      <div className="absolute -bottom-[20%] left-[20%] w-[600px] h-[600px] bg-purple-500/10 rounded-full blur-[150px]" />
+      <div className="absolute top-[40%] -right-[10%] w-[400px] h-[400px] bg-indigo-500/10 rounded-full blur-[150px]" />
+      <div className="absolute -bottom-[20%] left-[20%] w-[600px] h-[600px] bg-rose-500/10 rounded-full blur-[150px]" />
     </div>
   );
 }

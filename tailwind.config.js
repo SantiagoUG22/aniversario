@@ -6,11 +6,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: '#0B0B0E',
-        surface: '#15151A',
-        primary: '#EAB308',
-        text: '#EDEDED',
-        muted: '#8F8F98',
+        background: '#020617',
+        surface: '#0F172A',
+        primary: '#FB7185',
+        text: '#F8FAFC',
+        muted: '#94A3B8',
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
